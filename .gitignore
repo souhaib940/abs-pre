@@ -1,0 +1,5 @@
+# Données personnelles : ne jamais publier
+*.json
+*.csv
+*.xlsx
+*.xls
