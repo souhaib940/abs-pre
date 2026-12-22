@@ -1,0 +1,620 @@
+{
+ "v": 1,
+ "cfg": {
+  "from": "2026-12-21",
+  "to": "2027-01-31",
+  "hours": 7,
+  "s1": 3,
+  "s2": 5,
+  "hol": [
+   {
+    "d": "2027-01-01",
+    "n": "Nouvel An"
+   },
+   {
+    "d": "2027-01-11",
+    "n": "Manifeste de l'Indépendance"
+   },
+   {
+    "d": "2027-01-14",
+    "n": "Nouvel An amazigh"
+   }
+  ]
+ },
+ "classes": [
+  {
+   "id": "G1C1",
+   "g": 1,
+   "name": "Classe 1",
+   "learners": [
+    {
+     "id": "g1c1_05",
+     "nom": "Ait Said Mohamed"
+    },
+    {
+     "id": "g1c1_20",
+     "nom": "Amsloh Abderrahim"
+    },
+    {
+     "id": "g1c1_15",
+     "nom": "Anebaoui Zahira"
+    },
+    {
+     "id": "g1c1_02",
+     "nom": "Bahhaj Mahere"
+    },
+    {
+     "id": "g1c1_18",
+     "nom": "Benzine Mohamed"
+    },
+    {
+     "id": "g1c1_03",
+     "nom": "Boulaid Boubaker"
+    },
+    {
+     "id": "g1c1_01",
+     "nom": "Daoudi Mustapha"
+    },
+    {
+     "id": "g1c1_22",
+     "nom": "El Kacimi Ikram"
+    },
+    {
+     "id": "g1c1_21",
+     "nom": "Elanbri Yasmine"
+    },
+    {
+     "id": "g1c1_17",
+     "nom": "Et-taoussi Imane"
+    },
+    {
+     "id": "g1c1_13",
+     "nom": "Ezzaki Abdessamad"
+    },
+    {
+     "id": "g1c1_07",
+     "nom": "Finiri Dounia"
+    },
+    {
+     "id": "g1c1_10",
+     "nom": "Hamami Hajar"
+    },
+    {
+     "id": "g1c1_09",
+     "nom": "Jamlaoui Ikhlass"
+    },
+    {
+     "id": "g1c1_06",
+     "nom": "Kahlaoui Imane"
+    },
+    {
+     "id": "g1c1_23",
+     "nom": "Khamrych Imane"
+    },
+    {
+     "id": "g1c1_08",
+     "nom": "Limam Hasna"
+    },
+    {
+     "id": "g1c1_24",
+     "nom": "Loulida Abderrafia"
+    },
+    {
+     "id": "g1c1_16",
+     "nom": "Maghouzi Nourddine"
+    },
+    {
+     "id": "g1c1_19",
+     "nom": "Najmi Sofaian"
+    },
+    {
+     "id": "g1c1_14",
+     "nom": "Ouharda Saida"
+    },
+    {
+     "id": "g1c1_11",
+     "nom": "Tahtoh Soulaymane"
+    },
+    {
+     "id": "g1c1_12",
+     "nom": "Ziadi Salma"
+    },
+    {
+     "id": "g1c1_04",
+     "nom": "Zitouni Siham"
+    }
+   ]
+  },
+  {
+   "id": "G1C2",
+   "g": 1,
+   "name": "Classe 2",
+   "learners": [
+    {
+     "id": "g1c2_08",
+     "nom": "Ait Moumou Raja"
+    },
+    {
+     "id": "g1c2_13",
+     "nom": "Azallade Fatimaezahra"
+    },
+    {
+     "id": "g1c2_03",
+     "nom": "Brahmi Zaineb"
+    },
+    {
+     "id": "g1c2_01",
+     "nom": "El Guettabi Abderrahmane"
+    },
+    {
+     "id": "g1c2_11",
+     "nom": "El-kadi Lahcen"
+    },
+    {
+     "id": "g1c2_17",
+     "nom": "Elkihel Souhail"
+    },
+    {
+     "id": "g1c2_15",
+     "nom": "Etrini Ilham"
+    },
+    {
+     "id": "g1c2_22",
+     "nom": "Gadda Anas"
+    },
+    {
+     "id": "g1c2_06",
+     "nom": "Hibba Hayat"
+    },
+    {
+     "id": "g1c2_05",
+     "nom": "Hilali Youssef"
+    },
+    {
+     "id": "g1c2_09",
+     "nom": "Kacim Raja"
+    },
+    {
+     "id": "g1c2_16",
+     "nom": "Karami Khadija"
+    },
+    {
+     "id": "g1c2_19",
+     "nom": "Kasdi Asma"
+    },
+    {
+     "id": "g1c2_20",
+     "nom": "Machrouhi Yassine"
+    },
+    {
+     "id": "g1c2_02",
+     "nom": "Manskou Hafida"
+    },
+    {
+     "id": "g1c2_21",
+     "nom": "Mousanane Fatiha"
+    },
+    {
+     "id": "g1c2_10",
+     "nom": "Ouchaaou Khalid"
+    },
+    {
+     "id": "g1c2_12",
+     "nom": "Rasmi Maroua"
+    },
+    {
+     "id": "g1c2_04",
+     "nom": "Razquaoui Brahim"
+    },
+    {
+     "id": "g1c2_18",
+     "nom": "Talibi Nabil"
+    },
+    {
+     "id": "g1c2_07",
+     "nom": "Yahya Khawla"
+    },
+    {
+     "id": "g1c2_14",
+     "nom": "Zouini Dikra"
+    }
+   ]
+  },
+  {
+   "id": "G1C3",
+   "g": 1,
+   "name": "Classe 3",
+   "learners": [
+    {
+     "id": "g1c3_03",
+     "nom": "Amahzoune Anwar"
+    },
+    {
+     "id": "g1c3_09",
+     "nom": "Amraoui El Mehdi"
+    },
+    {
+     "id": "g1c3_22",
+     "nom": "Arroub Atmane"
+    },
+    {
+     "id": "g1c3_02",
+     "nom": "Ayyoubi Houssam"
+    },
+    {
+     "id": "g1c3_20",
+     "nom": "Benallal Fatima-zahra"
+    },
+    {
+     "id": "g1c3_14",
+     "nom": "Bhailil Sabrine"
+    },
+    {
+     "id": "g1c3_19",
+     "nom": "El Azyzy Salah-eddine"
+    },
+    {
+     "id": "g1c3_04",
+     "nom": "Elfadili Youssef"
+    },
+    {
+     "id": "g1c3_07",
+     "nom": "Elmesafy Mustapha"
+    },
+    {
+     "id": "g1c3_12",
+     "nom": "Fail Youssef"
+    },
+    {
+     "id": "g1c3_08",
+     "nom": "Hafsa Ghazi"
+    },
+    {
+     "id": "g1c3_17",
+     "nom": "Iazane Sabah"
+    },
+    {
+     "id": "g1c3_10",
+     "nom": "Idane Chourouk"
+    },
+    {
+     "id": "g1c3_23",
+     "nom": "Kazdari Ayoub"
+    },
+    {
+     "id": "g1c3_01",
+     "nom": "Motia Ahlam"
+    },
+    {
+     "id": "g1c3_21",
+     "nom": "Oukaamouch Abdessamad"
+    },
+    {
+     "id": "g1c3_11",
+     "nom": "Rouichi Assia"
+    },
+    {
+     "id": "g1c3_05",
+     "nom": "Saadaoui Ilhame"
+    },
+    {
+     "id": "g1c3_06",
+     "nom": "Saadna Ikram"
+    },
+    {
+     "id": "g1c3_16",
+     "nom": "Salhi Ayoub"
+    },
+    {
+     "id": "g1c3_18",
+     "nom": "Sektaoui Chaima"
+    },
+    {
+     "id": "g1c3_13",
+     "nom": "Soubi Charaf"
+    },
+    {
+     "id": "g1c3_15",
+     "nom": "Taleb Yahya"
+    }
+   ]
+  },
+  {
+   "id": "G2C1",
+   "g": 2,
+   "name": "Classe 1",
+   "learners": [
+    {
+     "id": "g2c1_17",
+     "nom": "Ammou Mohamed"
+    },
+    {
+     "id": "g2c1_05",
+     "nom": "Belbassi Mohammed"
+    },
+    {
+     "id": "g2c1_13",
+     "nom": "Boulmane Raja"
+    },
+    {
+     "id": "g2c1_23",
+     "nom": "Chaouki Ismail"
+    },
+    {
+     "id": "g2c1_15",
+     "nom": "El Ghalmi Hiba"
+    },
+    {
+     "id": "g2c1_06",
+     "nom": "El Jedayny Nawfam"
+    },
+    {
+     "id": "g2c1_18",
+     "nom": "El Kaouye Ayoub"
+    },
+    {
+     "id": "g2c1_04",
+     "nom": "Elmendoub Ayoub"
+    },
+    {
+     "id": "g2c1_14",
+     "nom": "Ennajmi Nadia"
+    },
+    {
+     "id": "g2c1_01",
+     "nom": "Ettayea Aya"
+    },
+    {
+     "id": "g2c1_19",
+     "nom": "Fadili Hamza"
+    },
+    {
+     "id": "g2c1_08",
+     "nom": "Ghoulam Fatima Ezzahra"
+    },
+    {
+     "id": "g2c1_16",
+     "nom": "Ighrane Said"
+    },
+    {
+     "id": "g2c1_21",
+     "nom": "Kazmou Fatima"
+    },
+    {
+     "id": "g2c1_20",
+     "nom": "Laanaya Mohamed"
+    },
+    {
+     "id": "g2c1_07",
+     "nom": "Mallouk Amine"
+    },
+    {
+     "id": "g2c1_10",
+     "nom": "Nadi Mohamed"
+    },
+    {
+     "id": "g2c1_03",
+     "nom": "Nafadi Issa"
+    },
+    {
+     "id": "g2c1_09",
+     "nom": "Oudaim Imane"
+    },
+    {
+     "id": "g2c1_11",
+     "nom": "Oussou Youssef"
+    },
+    {
+     "id": "g2c1_12",
+     "nom": "Rajif Imane"
+    },
+    {
+     "id": "g2c1_02",
+     "nom": "Toubali Houria"
+    },
+    {
+     "id": "g2c1_22",
+     "nom": "Zguit Omar"
+    }
+   ]
+  },
+  {
+   "id": "G2C2",
+   "g": 2,
+   "name": "Classe 2",
+   "learners": [
+    {
+     "id": "g2c2_16",
+     "nom": "Bah Fatou"
+    },
+    {
+     "id": "g2c2_14",
+     "nom": "Berkaoui Anas"
+    },
+    {
+     "id": "g2c2_09",
+     "nom": "Bouanga Rida"
+    },
+    {
+     "id": "g2c2_04",
+     "nom": "Bourzik Abdellah"
+    },
+    {
+     "id": "g2c2_20",
+     "nom": "Byad Youness"
+    },
+    {
+     "id": "g2c2_02",
+     "nom": "Chabbi Mehdi"
+    },
+    {
+     "id": "g2c2_21",
+     "nom": "Chafiki Khadija"
+    },
+    {
+     "id": "g2c2_05",
+     "nom": "Elhattab Yassine"
+    },
+    {
+     "id": "g2c2_08",
+     "nom": "Fetah Khadija"
+    },
+    {
+     "id": "g2c2_17",
+     "nom": "Hasna Khalis"
+    },
+    {
+     "id": "g2c2_13",
+     "nom": "Magour Youness"
+    },
+    {
+     "id": "g2c2_06",
+     "nom": "Mazdou Youssef"
+    },
+    {
+     "id": "g2c2_11",
+     "nom": "Mito Imane"
+    },
+    {
+     "id": "g2c2_18",
+     "nom": "Mouline Abdellah"
+    },
+    {
+     "id": "g2c2_10",
+     "nom": "Ouadil Samir"
+    },
+    {
+     "id": "g2c2_07",
+     "nom": "Rizkou El Mahdi"
+    },
+    {
+     "id": "g2c2_15",
+     "nom": "Tiabi Imane"
+    },
+    {
+     "id": "g2c2_19",
+     "nom": "Tiabi Khawla"
+    },
+    {
+     "id": "g2c2_12",
+     "nom": "Tiazziti Jihad"
+    },
+    {
+     "id": "g2c2_03",
+     "nom": "Zahiri Asma"
+    },
+    {
+     "id": "g2c2_01",
+     "nom": "Zinor Khaled"
+    }
+   ]
+  },
+  {
+   "id": "G2C3",
+   "g": 2,
+   "name": "Classe 3",
+   "learners": [
+    {
+     "id": "g2c3_11",
+     "nom": "Abdelkhaleq Ezzouhairi"
+    },
+    {
+     "id": "g2c3_17",
+     "nom": "Agoudal Sabir"
+    },
+    {
+     "id": "g2c3_04",
+     "nom": "Ajil Ayman"
+    },
+    {
+     "id": "g2c3_07",
+     "nom": "Bakhcha Mohamed"
+    },
+    {
+     "id": "g2c3_23",
+     "nom": "Bassry Othmane"
+    },
+    {
+     "id": "g2c3_06",
+     "nom": "Ben Mohamd Hamza"
+    },
+    {
+     "id": "g2c3_20",
+     "nom": "Boussami Salma"
+    },
+    {
+     "id": "g2c3_03",
+     "nom": "Darami Wiame"
+    },
+    {
+     "id": "g2c3_21",
+     "nom": "El Arbaoui Imane"
+    },
+    {
+     "id": "g2c3_22",
+     "nom": "El Marzoqi Brahim"
+    },
+    {
+     "id": "g2c3_02",
+     "nom": "Elahya Hamza"
+    },
+    {
+     "id": "g2c3_15",
+     "nom": "Essafi Aya"
+    },
+    {
+     "id": "g2c3_01",
+     "nom": "Fariaa Faissal"
+    },
+    {
+     "id": "g2c3_09",
+     "nom": "Gallay Hakim"
+    },
+    {
+     "id": "g2c3_05",
+     "nom": "Hafid Rida"
+    },
+    {
+     "id": "g2c3_19",
+     "nom": "Hassani Hajar"
+    },
+    {
+     "id": "g2c3_08",
+     "nom": "Kamcha Houda"
+    },
+    {
+     "id": "g2c3_14",
+     "nom": "Madrane Samiha"
+    },
+    {
+     "id": "g2c3_18",
+     "nom": "Noam Aya"
+    },
+    {
+     "id": "g2c3_10",
+     "nom": "Ouadich Nisrine"
+    },
+    {
+     "id": "g2c3_13",
+     "nom": "Outamzilt Latifa"
+    },
+    {
+     "id": "g2c3_24",
+     "nom": "Rizki Ayoub"
+    },
+    {
+     "id": "g2c3_12",
+     "nom": "Sadik Othmane"
+    },
+    {
+     "id": "g2c3_16",
+     "nom": "Soufi Ezz-eddine"
+    }
+   ]
+  }
+ ],
+ "marks": {},
+ "notes": {},
+ "saved": null,
+ "dirty": false
+}

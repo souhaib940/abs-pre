@@ -3,3 +3,6 @@
 *.csv
 *.xlsx
 *.xls
+
+# Exception : liste des apprenants chargée par le site (noms uniquement)
+!data.json
