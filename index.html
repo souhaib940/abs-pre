@@ -135,7 +135,7 @@ async function gpush(){if(!gready)return gload();if(gbusy||!gpend)return;gbusy=t
  catch(e){gbusy=false;gpend=true;if(e&&e.status===401)return gauth();gst('ko')}}
 async function gpoll(){if(!gt||!gready||gbusy||gpend||document.hidden||editing())return;gbusy=true;try{const g=await gget();if(g&&g.sha!==gsha&&!gpend){gset(g.o,g.sha,true);if(!editing())render();toast('Données mises à jour par un autre utilisateur.')}}catch(e){if(e&&e.status===401){gbusy=false;return gauth()}}gbusy=false;if(gpend)gq()}
 setInterval(gpoll,3e4);addEventListener('focus',gpoll);document.addEventListener('visibilitychange',gpoll);
-async function login(pw){let t;try{t=await unlock(pw)}catch(e){return toast('Mot de passe incorrect.')}gt=t;localStorage.setItem(GK,t);glock=false;render();gload()}
+async function login(pw){let t;if(!window.crypto?.subtle)return toast('Connexion sécurisée requise : ouvrez https://'+location.host+location.pathname);try{t=await unlock(pw)}catch(e){return toast('Mot de passe incorrect.')}gt=t;localStorage.setItem(GK,t);glock=false;render();gload()}
 async function local(){if(FS)try{FH=await db('readonly',o=>o.get('file'))||null}catch(e){}
  if(!FH)return render();if(await FH.queryPermission({mode:'readwrite'})==='granted')return resume(false);locked=true;render()}
 let tt;function toast(t){const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,4500)}
