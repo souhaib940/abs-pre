@@ -16,6 +16,8 @@ Tout tient dans un seul fichier : `index.html` (HTML, CSS et JavaScript, sans in
 - **Taux avec contexte** : par exemple « 66,7 % – 2 j sur 3 ».
 - **Vue jour** pour téléphone (par défaut sous 700 px), avec de grands boutons Présent / Absent / Retard.
 - **Recherche** d'un apprenant dans toutes les classes, sans tenir compte des accents.
+- **Tri du Récap** : cliquer sur un titre de colonne (absences, retards, heures…) pour trier les apprenants.
+- **Annuler** une saisie : bouton « Annuler » après chaque modification, ou **Ctrl+Z** pour revenir plusieurs étapes en arrière (jusqu'au rechargement de la page).
 - Après **F5**, la page reste au même endroit (onglet, classe, semaine ou jour, filtres, défilement).
 
 ## Données partagées
