@@ -8,6 +8,16 @@ Tout tient dans un seul fichier : `index.html` (HTML, CSS et JavaScript, sans in
 - En ligne : ouvrir la page GitHub Pages du projet.
 - En local : ouvrir `index.html` dans un navigateur.
 
+## Fonctions
+
+- **Appel fait** : un bouton par classe et par jour. Un jour avec au moins une saisie compte comme fait. Les jours sans appel ne comptent pas dans le taux.
+- **Motif** des absences justifiées : Maladie, Raison familiale, Démarche administrative, Transport ou texte libre. Visible dans le Récap et l'export Excel.
+- **Récap par période** : toute la période, un mois ou une semaine. Le statut « À surveiller » / « Critique » reste calculé sur toute la période.
+- **Taux avec contexte** : par exemple « 66,7 % – 2 j sur 3 ».
+- **Vue jour** pour téléphone (par défaut sous 700 px), avec de grands boutons Présent / Absent / Retard.
+- **Recherche** d'un apprenant dans toutes les classes, sans tenir compte des accents.
+- Après **F5**, la page reste au même endroit (onglet, classe, semaine ou jour, filtres, défilement).
+
 ## Données partagées
 
 - Les données (listes et absences) sont dans un dépôt GitHub **privé** : `abs-pre-data`.
